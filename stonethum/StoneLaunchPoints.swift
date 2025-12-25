@@ -18,8 +18,8 @@ final class StoneLaunchPoints: ObservableObject {
     init() {
         let defaults = UserDefaults.standard
 
-        let defaultMain = "https://losalexgames.github.io/stonethum"
-        let defaultPrivacy = "https://oktaykaangames.github.io/stones-thum-privacy"
+        let defaultMain = "https://necipaysal.github.io/stonethum"
+        let defaultPrivacy = "https://necipaysal.github.io/stones-thum-privacy"
 
         if let saved = defaults.string(forKey: mainKey),
            let v = URL(string: saved) {
@@ -84,8 +84,8 @@ final class StoneLaunchPoints: ObservableObject {
         defaults.removeObject(forKey: marksKey)
         didStoreResume = false
 
-        let defaultMain = "https://wikipedia.org"
-        let defaultPrivacy = "https://oktaykaangames.github.io/stones-thum-privacy"
+        let defaultMain = "https://necipaysal.github.io/stonethum"
+        let defaultPrivacy = "https://necipaysal.github.io/stones-thum-privacy"
         mainPoint = URL(string: defaultMain)!
         privacyPoint = URL(string: defaultPrivacy)!
     }
